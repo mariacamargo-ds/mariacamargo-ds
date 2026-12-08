@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,16,24&height=200&section=header&text=Sejam%20Bem-vindos%20%&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Maria%20Eduarda%20da%20Cruz%20|%20Data%20Science%20&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
 
-Sou estudante de Ciência de Dados na **Fatec Cotia** e bolsista de Iniciação Científica no programa **SmartB100**, pela FAPESP (Fundação de Amparo à Pesquisa no Estado de São Paulo). Trabalho na interseção entre LLMs, recuperação de informação e avaliação de alucinações, com aplicações em domínios agrícolas especializados.
+Sou estudante de Ciência de Dados na **Fatec Cotia** e sou aluna voluntária de Iniciação Científica no programa **SmartB100**, pela FAPESP (Fundação de Amparo à Pesquisa no Estado de São Paulo). Trabalho na interseção entre LLMs, recuperação de informação e avaliação de alucinações, com aplicações em domínios agrícolas especializados.
 
 </div>
 
